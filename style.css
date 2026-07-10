@@ -1,0 +1,252 @@
+/* Configurações Globais */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ==========================================
+   VARIÁVEIS DO TEMA ESCURO (Tons de Verde Escuro)
+   ========================================== */
+body.dark-theme {
+    background-color: #06140d; /* Fundo principal verde bem escuro */
+    color: #e2f0e9; /* Texto claro esverdeado */
+}
+
+body.dark-theme .post-card {
+    background-color: #0b2216; /* Fundo do card verde escuro */
+    border: 1px solid #163e28;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-theme .post-card h2 {
+    color: #ffffff;
+}
+
+body.dark-theme .excerpt {
+    color: #a3c7b4; /* Texto descritivo verde acinzentado */
+}
+
+body.dark-theme .reaction-btn {
+    background-color: #040d09;
+    border: 1px solid #163e28;
+    color: #a3c7b4;
+}
+
+body.dark-theme .reaction-btn:hover {
+    background-color: #163e28;
+}
+
+body.dark-theme .source a {
+    color: #4ade80; /* Link verde brilhante para contraste */
+}
+
+body.dark-theme .author {
+    color: #4ade80;
+    background-color: rgba(74, 222, 128, 0.1);
+}
+
+/* ==========================================
+   VARIÁVEIS DO TEMA CLARO (Tons de Verde Claro)
+   ========================================== */
+body.light-theme {
+    background-color: #f0f7f4; /* Fundo principal verde bem clarinho */
+    color: #0f2d1e; /* Texto escuro esverdeado */
+}
+
+body.light-theme .post-card {
+    background-color: #ffffff; /* Fundo do card branco limpo */
+    border: 1px solid #cde2d6;
+    box-shadow: 0 4px 12px rgba(15, 45, 30, 0.06);
+}
+
+body.light-theme .post-card h2 {
+    color: #0f2d1e;
+}
+
+body.light-theme .excerpt {
+    color: #3b5e4c;
+}
+
+body.light-theme .reaction-btn {
+    background-color: #e3f0e9;
+    border: 1px solid #cde2d6;
+    color: #2d4a3b;
+}
+
+body.light-theme .reaction-btn:hover {
+    background-color: #cde2d6;
+}
+
+body.light-theme .source a {
+    box-shadow: none;
+    color: #16a34a; /* Link verde folha */
+}
+
+body.light-theme .author {
+    color: #16a34a;
+    background-color: rgba(22, 163, 74, 0.1);
+}
+
+
+/* ==========================================
+   ESTRUTURA E LAYOUT DO BLOG
+   ========================================== */
+
+/* Cabeçalho fixo adaptado para a paleta verde (Verde Pastel Claro) */
+.blog-header {
+    width: 100%;
+    background-color: #bbf7d0; /* Tom verde pastel para combinar */
+    color: #0f2d1e;
+    text-align: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.blog-header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.blog-header p {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Layout das Grid de Posts */
+.blog-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px; 
+    max-width: 1250px;
+    width: 100%;
+    padding: 50px 20px; 
+    box-sizing: border-box;
+}
+
+/* Card de cada Post */
+.post-card {
+    border-radius: 8px;
+    padding: 35px 25px;
+    width: 380px;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card de Imagem Interno */
+.image-placeholder {
+    width: 100px;
+    height: 100px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.06), 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.emoji-icon {
+    font-size: 3rem;
+}
+
+/* Tipografia */
+.post-card h2 {
+    font-size: 1.55rem;
+    margin: 0 0 15px 0;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.author {
+    font-size: 0.95rem;
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin: 0 0 20px 0;
+    font-weight: 600;
+}
+
+.excerpt {
+    font-size: 0.98rem;
+    line-height: 1.6;
+    margin: 0 0 20px 0;
+    text-align: center;
+}
+
+.source {
+    font-size: 0.9rem;
+    margin: 0 0 25px 0;
+}
+
+.source a {
+    text-decoration: underline;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+/* Botões de Reação */
+.reactions-container {
+    display: flex;
+    gap: 12px;
+    margin-top: auto;
+}
+
+.reaction-btn {
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.reaction-btn:active {
+    transform: scale(0.95);
+}
+
+/* Botão Flutuante do Tema (Mantendo o gradiente destacado) */
+.theme-toggle {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: linear-gradient(135deg, #22c55e, #16a34a); /* Gradiente em tons de verde ativo */
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    outline: none;
+    transition: transform 0.2s ease;
+    z-index: 1000;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.05);
+}
+
+.theme-toggle:active {
+    transform: scale(0.95);
+}
+
+.theme-icon {
+    font-size: 1.4rem;
+}
